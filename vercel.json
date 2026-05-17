@@ -1,0 +1,8 @@
+{
+  "crons": [
+    {
+      "path": "/api/shuffle",
+      "schedule": "0 3 * * *"
+    }
+  ]
+}
